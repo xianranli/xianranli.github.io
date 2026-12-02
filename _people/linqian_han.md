@@ -1,6 +1,6 @@
 ---
 name: Linqian Han
-position: postdoc
+position: alumni
 avatar: Linqian Han.jpg
 joined: 2023
 ---
