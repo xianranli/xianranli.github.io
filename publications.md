@@ -10,7 +10,6 @@ For the complete list, see [google scholar](https://scholar.google.com/citations
 _Harnessing citizen science to contextualize adaptation mechanism discovery_<br>
 Laura E Tibbs-Cortes, Linqian Han, Jeremy B Jewell, Puranjit Singh, Haiyan Huang, Ryan Benke, Tony Trieu, Zhou Tang, Soyeon Choi, Jianxin Zhao, Eudald Illa Berenguer, Thomas H Pendergast, Bing Liu, Tina Le, Kankshita Swaminathan, Xiaoyu Weng, Carson Andorf, Michelle A Graham, Karen Sanguinet, Zhiwu Zhang, Laura E Bartley, Yin Bao, Wayne Parrott, Katrien M Devos, Thomas Juenger, Jianming Yu, Xianran Li<br>
 **Cell**, 2026. 189: 4650-4663. ([Article](https://doi.org/10.1016/j.cell.2026.04.039))<br>
-<br><br>
 (Highlighted by Preview [The silicon citizen naturalist](https://doi.org/10.1016/j.cell.2026.07.002))<br>
 (Highlighted by Preview [Deciphering plant phenotypic plasticity with AI-powered citizen science](10.1016/j.molp.2026.07.020))<br>
 (Press release by USDA ARS  [Combining Citizen Science and AI to Better Understand Agriculture](https://scientificdiscoveries.ars.usda.gov/tellus/stories/articles/combining-citizen-science-and-ai-better-understand-agriculture))<br>
@@ -18,23 +17,19 @@ Laura E Tibbs-Cortes, Linqian Han, Jeremy B Jewell, Puranjit Singh, Haiyan Huang
 _Decoding genetic basis of nitrogen use efficiency in maize using AI-generated deep phenotypes_<br>
 Haoyan Yang, Lingju Zeng, Xiangjian Gou, Yang Shao, Xianlong Song, Shuang Zhang, Xiaoyan Qian, Zhenwei Zhang, Xiao Wang, Haitao Li, Bo Peng, Juliet Nkiruka Anyanwu, Zihao Zheng, Linqian Han, Ling Zhou, Mustafa Bulut, Peng Song, Wanneng Yang, Yingjie Xiao, Wenqiang Li, Mingqiu Dai, Fazhan Qiu, Jian Zhang, Baobao Wang, Alisdair R Fernie, Haiyang Wang, Han Zhao, Xianran Li<sup>*</sup>, Jianbing Yan<sup>*</sup>, Tingting Guo<sup>*</sup><br>
 **Molecular Plant**, 2026. 19(11): 2198-2219 ([Article](https://doi.org/10.1016/j.molp.2026.08.005))<br>
-<br><br>
 
 _Persistent and transient QTLs underlying growth trajectory of plant height in sorghum_<br>
 Boris ME Alladassi, Qi Mu, Jialu Wei, Fernando E Miguez, Kevin Price, Xianran Li<sup>*</sup>, Jianming Yu<sup>*</sup><br>
 **Journal of Experimental Botany**, 2026. 77: 2925-2936.([Article](https://doi.org/10.1093/jxb/erag062))<br> 
-<br><br>
 
 ### 2025
 _Deep neural networks autonomously learn and utilize critical environmental conditions to capture the impacts of weather on spring wheat performance_<br>
 Ryan L Benke, Linqian Han, Kimberly A Garland-Campbell, Xianran Li<br>
 **Computers and Electronics in Agriculture**, 2025. 237: 1100665.([Article](https://doi.org/10.1016/j.compag.2025.110665))<br> 
-<br><br>
 
 _Integrated phenomic and genomic analyses unveil modes of altered phenotypic plasticity during wheat improvement_<br>
 Linqian Han, Xiaoming Wang, Ryan Benke, Laura E Tibbs-Cortes, Peng Zhao, Karen A Sanguinet, Zhiwu Zhang, Shengbao Xu, Jianming Yu, Xianran Li<br>
 **Genome Biology**, 2025. 26: 256.([Article](https://doi.org/10.1186/s13059-025-03740-1))<br>
-<br><br>
 
 _A MYB transcription factor underlying plant height in sorghum qHT7.1 and maize Brachytic 1 loci_<br>
 Bosen Zhang, Amber L. Hauvermale, Zhiwu Zhang, Alison Thompson, Clark Neely, Aaron Esser, Michael Pumphrey, Kimberly Garland-Campbell, Jianming Yu, Camille Steber<sup>*</sup>, Xianran Li<sup>*</sup><br>
